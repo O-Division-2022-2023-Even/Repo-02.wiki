@@ -2,7 +2,7 @@
 
 |SL.no|Consumables|Specification|as|per|BOM| |Quantity|Total| |Unit Embodied Energy| |Total Embodied Energy|
 |-----|-----------|-------------|--|---|---|-|--------|-----|-|--------------------|-|---------------------|
-|||length(m)|width(m)|Thickness(m)|Volume(m^3)|Weight(kg)||Volume(m^3)|Weight(kg)|MJ/m^3|MJ/kg|MJ|
+|||length(m)|width(m)|Thickness(m)|Volume(m^3)|Weight(kg)||Volume(m^3)|Weight(kg)| MJ/m^3| MJ/kg MJ|
 |1|Foam Sheet(CMS)|0.48|0.2|0.012|1.152*10^-4|0.9216|1|1.152*10^-4|0.9216|-|85|78.3|
 |2|Acrylic Sheet(side frame)|0.56|0.08|0.006|2.68*10^-4|0.317|2|5.36*10^-4|0.634|-|117|37.08|
 |3|Foam Sheet(base)|0.6|0.6|0.012|4.32*10^-3|0.864|1|4.32*10^-3|0.514|-|85|44.06|
